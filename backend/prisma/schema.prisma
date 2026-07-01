@@ -23,3 +23,20 @@ model User {
   updatedAt DateTime @updatedAt
   mfaEnabled Boolean @default(false)
 }
+
+model Agent {
+  id          String   @id @default(uuid())
+  name        String
+  description String
+  type        String
+  status      String   @default("IDLE")
+  createdAt   DateTime @default(now())
+}
+
+model Workflow {
+  id          String   @id @default(uuid())
+  name        String
+  definition  Json
+  status      String   @default("DRAFT")
+  createdAt   DateTime @default(now())
+}
