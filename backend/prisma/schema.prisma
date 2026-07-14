@@ -40,3 +40,17 @@ model Workflow {
   status      String   @default("DRAFT")
   createdAt   DateTime @default(now())
 }
+
+model KnowledgeBase {
+  id          String   @id @default(uuid())
+  name        String
+  documents   Document[]
+}
+
+model Document {
+  id              String   @id @default(uuid())
+  title           String
+  s3Url           String
+  knowledgeBaseId String
+  knowledgeBase   KnowledgeBase @relation(fields: [knowledgeBaseId], references: [id])
+}
