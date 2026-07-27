@@ -1,0 +1,16 @@
+﻿version: '3.8'
+services:
+  backend:
+    build: ./backend
+    ports: ["3001:3001"]
+    environment:
+      - DATABASE_URL=postgresql://user:password@db:5432/ai_command_center
+  frontend:
+    build: ./frontend
+    ports: ["80:80"]
+  db:
+    image: postgres:15
+    environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=ai_command_center
