@@ -4,7 +4,7 @@ import Topbar from '@/components/Topbar';
 
 export default function DashboardLayout() {
   return (
-    <div className="flex h-screen overflow-hidden bg-slate-50 dark:bg-slate-900">
+    <div className="flex h-screen overflow-hidden bg-slate-50 dark:bg-slate-900 flex-col md:flex-row">
       <Sidebar />
       <div className="flex flex-col flex-1 overflow-hidden">
         <Topbar />
