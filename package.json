@@ -1,0 +1,10 @@
+﻿{
+  "name": "ai-command-center",
+  "version": "1.0.0",
+  "description": "AI Command Center for Enterprise Automation Monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
